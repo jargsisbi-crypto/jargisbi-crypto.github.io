@@ -90,9 +90,8 @@ social:
 # ── About ──────────────────────────────────────────────────────────────
 # Use | for multi-line text. Indent each line by 2 spaces.
 about: |
-Técnico en sistemas y telecomunicaciones con experiencia en soporte técnico, gestión de redes, administración de plataformas de control, automatización de procesos y distribución logística.
+  Técnico en sistemas y telecomunicaciones con experiencia en soporte técnico, gestión de redes, administración de plataformas de control, automatización de procesos y distribución logística.
   Conocimientos en SAP HANA, Power BI, Excel avanzado, plataformas FORTINET y MIKROTIK, así como en el desarrollo de formularios web y reportes automatizados. Orientado a la mejora continua, la resolución de problemas y la optimización de procesos operativos.
-
 # ── Stats ──────────────────────────────────────────────────────────────
 # Customise each label and value freely — change "Projects Shipped" to
 # "Active Customers", "Happy Clients", "Open Source Stars", etc.
