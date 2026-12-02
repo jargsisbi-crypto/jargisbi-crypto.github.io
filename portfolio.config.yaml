@@ -23,8 +23,8 @@ title: "Perfil Profesional"
 tagline: "Cambiar las reglas es innovar"
 email: "jarg.sis.bi@gmail.com"
 phone: "591 75533312"                    # Optional — e.g. "+1 (555) 000-1234". Shown in contact section and resume.
-location: "Urb. Paititi 2da entrada uv12"
-avatarUrl: "https://api.dicebear.com/9.x/fun-emoji/svg?seed=Alex&mouth[]=wideSmile&radius=12"  # Demo avatar — replace with your own photo URL (see instructions below)
+location: "Bolivia"
+avatarUrl: ""  # Demo avatar — replace with your own photo URL (see instructions below)
 # How to add a profile photo (free, no extra account needed):
 #   1. Go to your GitHub repo → click "Add file" → "Upload files"
 #   2. Upload your photo (e.g. avatar.jpg) into a folder called "public/"
@@ -77,12 +77,12 @@ sections:
   - { id: education,      show: true  }
   - { id: certifications, show: true  }
   - { id: publications,   show: false }
-  - { id: testimonials,   show: true  }
+  - { id: testimonials,   show: false  }
   - { id: contact,        show: true  }
 
 # ── Social links ───────────────────────────── (leave blank to hide) ───
 social:
-  github:   "https://github.com/yourusername"
+  github:   "https://github.com/jargisbi-crypto"
   linkedin: "https://linkedin.com/in/yourusername"
   twitter:  ""
   website:  ""
@@ -90,11 +90,9 @@ social:
 # ── About ──────────────────────────────────────────────────────────────
 # Use | for multi-line text. Indent each line by 2 spaces.
 about: |
-  I'm a portfolio-resume engineer with 5+ years of experience building products
-  that people love. I specialize in React, Node.js, and distributed systems.
-  When I'm not coding, I'm hiking trails or experimenting with new coffee
-  brewing methods.
-
+ Técnico en sistemas y telecomunicaciones con experiencia en soporte técnico, gestión de redes, administración de plataformas de control, automatización de procesos y distribución logística.
+  Conocimientos en SAP HANA, Power BI, Excel avanzado, plataformas FORTINET y MIKROTIK, así como en el desarrollo de formularios web y reportes automatizados. Orientado a la mejora continua,
+  la resolución de problemas y la optimización de procesos operativos.
 
 # ── Stats ──────────────────────────────────────────────────────────────
 # Customise each label and value freely — change "Projects Shipped" to
@@ -115,115 +113,124 @@ stats:
 # ── Languages ──────────────────────────────────────────────────────────
 # level options: Native | Fluent | Conversational | Basic
 languages:
-  - { name: "English",  level: "Native"        }
-  - { name: "Spanish",  level: "Conversational" }
-  - { name: "Mandarin", level: "Basic"          }
+  - { name: "English",  level: "Intermedio"        }
+  - { name: "Spanish",  level: "Nativo" }
 
 # ── Skills ─────────────────────────────────────────────────────────────
 skills:
-  - category: "Frontend"
-    items: [React, TypeScript, Next.js, Tailwind CSS, Framer Motion]
-  - category: "Backend"
-    items: [Node.js, Express, PostgreSQL, Redis, GraphQL]
-  - category: "DevOps"
-    items: [Docker, AWS, CI/CD, Kubernetes, Terraform]
-  - category: "Tools"
-    items: [Git, Figma, Jest, Storybook, Datadog]
+  - category: "Sistemas y Redes"
+    items: [Soporte Técnico, Redes, Telecomunicaciones, FORTINET, MIKROTIK, Reparación de Equipos]
+  - category: "Datos y Automatización"
+    items: [Power BI, Excel Avanzado (Macros), SAP HANA, PostgreSQL]
+  - category: "Desarrollo y Web"
+    items: [Desarrollo Web, Formularios Web, Django, Automatizaciones Dinámicas]
+  - category: "Logística"
+    items: [Gestión de Inventarios, FIFO - FEFO, Logística, WMS, Optimización de Centros]
+  - category: "Aptitudes"
+    items: [Entendimiento Rápido, Adaptación Inmediata, Desarrollo Continuo]
 
 # ── Experience ─────────────────────────────────────────────────────────
 experience:
-  - company: "Acme Corp"
-    role: "Senior Full-Stack Engineer"
-    period: "2022 – Present"
+  - company: "Industrias Venado"
+    role: "Auxiliar de Distribución"
+    period: "Abril 2025 – Presente"
     description: |
-      Led migration of monolithic Rails app to microservices.
-      Reduced p99 latency by 60%. Mentored a team of 4 engineers.
+      Gestión de transporte interno y externo de mercadería, planificación operativa en plataformas DMS.
+      Control de ruteo con aplicación externa de camiones. Presentación de propuestas de mejora para la operativa y lógica de Excel avanzado.
     highlights:
-      - Microservices migration
-      - 60% latency reduction
-      - Team leadership
+      - Canales atendidos: Horizontal, Provincia, Tradicional, Supermercado, Gastronómico, instituciones.
+      - Integración de indicadores con Power BI y generación de reportes diarios y mensuales.
+      - Gestión de pagos en SAP HANA y movimientos entre diferentes centros.
+      - Último proyecto: desarrollo de aplicativo web para devoluciones de mercadería.
 
-  - company: "Startup XYZ"
-    role: "Software Engineer"
-    period: "2020 – 2022"
+  - company: "Industrias Venado"
+    role: "Auxiliar de Sistemas Nivel Oriente y Valles"
+    period: "Enero 2024 – Marzo 2025"
     description: |
-      Built real-time collaboration features for a SaaS platform serving
-      50k users. Owned the entire frontend from scratch.
+      Manejo de múltiples plataformas de control para equipos. Atención de incidencias de telecomunicaciones.
     highlights:
-      - Real-time collaboration
-      - 50k users
-      - Frontend ownership
+      - Participación en proyectos de cambio de equipos FORTINET y MIKROTIK.
+      - Lanzamiento de nuevas plataformas de automatización (formularios web, reportes).
+      - Gestión de trabajos y soportes en SAP HANA.
 
-  - company: "Freelance"
-    role: "Web Developer"
-    period: "2018 – 2020"
+  - company: "Industrias Venado"
+    role: "Consultor Externo en Sistemas"
+    period: "Agosto 2023 – Diciembre 2023"
     description: |
-      Delivered 20+ web projects for small businesses and agencies across
-      e-commerce, marketing, and internal tools.
-    highlights:
-      - 20+ projects
-      - E-commerce
-      - Internal tools
+      Soporte externo en el área de sistemas. Implementación y mantenimiento de soluciones informáticas.
+
+  - company: "Industrias Venado"
+    role: "Pasantía en Sistemas"
+    period: "Mayo 2023 – Julio 2023"
+    description: |
+      Apoyo en el área de sistemas y telecomunicaciones.
+
+  - company: "NAIRA"
+    role: "Apoyo Externo (Tercero)"
+    period: "2021 – Abril 2023"
+    description: |
+      Servicios en electricidad, instalación de redes, cámaras y cableado de seguridad. Soporte en telecomunicaciones y reparación de equipos (laptops, PC y otros).
+
+  - company: "Librería Bazar"
+    role: "Gestión de Mejoras"
+    period: "2019 – 2021"
+    description: |
+      Implementación de mejoras para el control de ventas. Gestión y manejo del libro de Kardex.
 
 # ── Projects ───────────────────────────────────────────────────────────
 # Set featured: true to show in the Featured section (max 3 recommended)
 projects:
-  - name: "OpenDesk"
-    description: "An open-source project management tool built with React and Go. 2.3k GitHub stars. Real-time updates via WebSockets."
-    tags: [React, Go, WebSockets, PostgreSQL]
-    liveUrl: "https://opendesk.example.com"
-    repoUrl: "https://github.com/yourusername/opendesk"
+  - name: "Aplicativo Web de Devoluciones"
+    description: "Desarrollo de un aplicativo web para la gestión de devoluciones de mercadería, con reportes y validaciones integradas para optimizar el flujo de trabajo."
+    tags: [Desarrollo Web, Automatización]
     featured: true
 
-  - name: "CodeLens"
-    description: "VS Code extension that uses AI to generate inline documentation. 10k+ installs from the marketplace."
-    tags: [TypeScript, OpenAI, "VS Code API"]
-    liveUrl: ""
-    repoUrl: "https://github.com/yourusername/codelens"
+  - name: "Implementación de Reportes Automatizados"
+    description: "Automatización de reportes operativos y de gerencia mediante la conexión de bases de datos PostgreSQL y SAP HANA con Power BI y formularios web dinámicos."
+    tags: [Power BI, SAP HANA, PostgreSQL, Automatización]
     featured: true
-
-  - name: "PriceWatch"
-    description: "Browser extension that tracks price history on e-commerce sites and alerts users to drops."
-    tags: [JavaScript, "Chrome API", Node.js]
-    liveUrl: "https://pricewatch.example.com"
-    repoUrl: "https://github.com/yourusername/pricewatch"
-    featured: false
-
-  - name: "Logbook"
-    description: "A minimalist journaling app with end-to-end encryption. Built in a weekend. 500+ users."
-    tags: ["React Native", SQLite, Crypto]
-    liveUrl: ""
-    repoUrl: "https://github.com/yourusername/logbook"
-    featured: false
 
 # ── Education ──────────────────────────────────────────────────────────
 education:
-  - institution: "University of California, Berkeley"
-    degree: "B.S. Computer Science"
-    period: "2014 – 2018"
+  - institution: "Domingo Savio (Universidad)"
+    degree: "Ingeniería en Sistemas"
+    period: "Cursando"
+  - institution: "Infocal (Instituto)"
+    degree: "Redes y Telecomunicaciones + Reparación de Equipos"
+    period: ""
+  - institution: "Domingo Savio (Instituto)"
+    degree: "Operador de Computadoras / Redes y Telecomunicaciones"
+    period: ""
+  - institution: "Capses (Instituto)"
+    degree: "Reparación de Equipos"
+    period: ""
+  - institution: "Eugenia Ravasco (Colegio)"
+    degree: "Bachillerato"
+    period: "2008 – 2020"
 
 # ── Certifications ─────────────────────────────────────────────────────
 certifications:
-  - title: "AWS Certified Solutions Architect – Associate"
-    issuer: "Amazon Web Services"
-    date: "2023"
-    credentialUrl: "https://aws.amazon.com/verification"
-    badgeUrl: "https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png"
-    tags: [Cloud, Architecture, AWS]
-
-  - title: "Professional Scrum Master I"
-    issuer: "Scrum.org"
-    date: "2022"
-    credentialUrl: "https://www.scrum.org/certificates"
-    badgeUrl: "https://images.credly.com/size/340x340/images/a2790314-008a-4c3d-9e11-2a8f48155adc/image.png"
-    tags: [Agile, Scrum, Leadership]
-
-  - title: "Google Professional Data Engineer"
-    issuer: "Google Cloud"
-    date: "2021"
-    credentialUrl: ""
-    badgeUrl: ""
-    tags: [Data, GCP, BigQuery]
+  - title: "Excel Avanzado + Prácticas y Macros"
+    issuer: "Udemy"
+    date: ""
+  - title: "Desarrollo Web + Desarrollo de Aplicaciones (Django)"
+    issuer: "Udemy"
+    date: ""
+  - title: "Power BI + Prácticas"
+    issuer: "Udemy"
+    date: ""
+  - title: "Gestión de Almacenes e Inventarios (FIFO, Stock y Logística)"
+    issuer: "Udemy"
+    date: ""
+  - title: "Gestión de Indicadores de KPIs + Power BI e Informes"
+    issuer: "Udemy"
+    date: ""
+  - title: "PostgreSQL + Power BI y Conexiones"
+    issuer: "Udemy"
+    date: ""
+  - title: "Automatizaciones Industriales 4.0"
+    issuer: "IngeLearn"
+    date: ""
 
 
 # ── Publications ───────────────────────────────────────────────────────
