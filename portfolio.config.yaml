@@ -1,120 +1,44 @@
+siteMode: "portfolio"
+siteUrl:  "https://jargisbi-crypto.github.io"
+showPoweredBy: false
 
-# ╔══════════════════════════════════════════════════════════════════════╗
-# ║              GitVitae — Portfolio Configuration                      ║
-# ║  This is the only file you need to edit.                             ║
-# ║  Run  pnpm check-config  to catch mistakes before deploying.         ║
-# ╚══════════════════════════════════════════════════════════════════════╝
-
-# ╔══════════════════════════════════════════════════════════════════════╗
-# ║  ** FIRST THING TO CHANGE **                                         ║
-# ║                                                                      ║
-# ║  siteMode: "landing"  → shows the GitVitae intro page (default)      ║
-# ║  siteMode: "portfolio" → shows YOUR portfolio                        ║
-# ║                                                                      ║
-# ║  Change it to "portfolio" once you have filled in your details.      ║
-# ╚══════════════════════════════════════════════════════════════════════╝
-siteMode: "portfolio"   # ← CHANGE THIS to "portfolio"
-siteUrl:  "https://yourusername.github.io"  # ← Your GitHub Pages URL (used for RSS & canonical links)
-showPoweredBy: false  # Set to true to show a small "Made with GitVitae" badge in your footer (helps others discover GitVitae)
-
-# ── Identity ───────────────────────────────────────────── (required) ──
-name: "Juan Armando Ramírez Garavito"              # Your name — shown in the header and used as a fallback in the avatar
-title: "Perfil Profesional"
-tagline: "Cambiar las reglas es innovar"
+name: "Juan Armando Ramírez Garavito"
+title: "Técnico en Sistemas y Telecomunicaciones"
+tagline: "Optimización de procesos, redes y desarrollo de soluciones"
 email: "jarg.sis.bi@gmail.com"
-phone: "591 75533312"                    # Optional — e.g. "+1 (555) 000-1234". Shown in contact section and resume.
+phone: "591 75533312"
 location: "Bolivia"
-avatarUrl: ""  # Demo avatar — replace with your own photo URL (see instructions below)
-# How to add a profile photo (free, no extra account needed):
-#   1. Go to your GitHub repo → click "Add file" → "Upload files"
-#   2. Upload your photo (e.g. avatar.jpg) into a folder called "public/"
-#   3. After committing, open the file on GitHub and copy the raw URL:
-#      https://raw.githubusercontent.com/YOU/your-repo/main/public/avatar.jpg
-#   4. Paste that URL here.
-# Leave empty to show your initials as a styled placeholder.
+avatarUrl: ""
 
-# ── Resume download ────────────────────────────────────────────────────
-# Optional: link directly to a hosted PDF (Google Drive, Dropbox, etc.)
-# If left blank the navbar "Resume" button opens the built-in resume page
-# where visitors can use "Save PDF" to print their own copy.
-#
-# How to get a direct download link:
-#   1. Visit /resume in your portfolio, click "Save PDF" -> save the file
-#   2. Upload that PDF to Google Drive / Dropbox and copy the direct link
-#   3. Paste the link below and update resumeFileName accordingly
-#
-# resumeUrl: "https://drive.google.com/uc?export=download&id=YOUR_FILE_ID"
-# resumeFileName: "Git_Vitae_Resume.pdf"
+openToWork: true
+defaultTheme: "system"
+colorPreset: "indigo"
 
-# ── Status ─────────────────────────────────────────────────────────────
-openToWork: true         # Shows "Open to Opportunities" banner when true
-
-# ── Theme ──────────────────────────────────────────────────────────────
-defaultTheme: "system"   # Options: light | dark | system
-colorPreset: "indigo"    # Options: indigo | emerald | rose | amber | ocean | slate | custom
-# primaryColor: "#6366f1" # Optional — pick any colour you like and paste its hex code here.
-                           # Overrides colorPreset above. To find a hex code:
-                           #   → Google "colour picker", pick a colour, copy the 6-digit code (e.g. #e11d48)
-                           #   → or grab one from coolors.co / your favourite site's colour
-
-resumeTheme:
-  twoColumn: "indigo"    # Accent color for the two-column resume layout
-  classic: "emerald"     # Accent color for the classic resume layout
-
-contactFormEndpoint: ""  # Optional — paste a Formspree URL (https://formspree.io/f/xxxx)
-                           # or any POST endpoint that accepts {name, email, message}.
-                           # Leave empty to use a pre-filled mailto: link instead.
-
-# ── Section visibility ─────────────────────────────────────────────────
-# Set show: false to hide any section from your portfolio
 sections:
   - { id: about,          show: true  }
-  - { id: stats,          show: false }  # Stats already appear as cards in the About section above — enable this only if you want a dedicated full-width stats section
+  - { id: stats,          show: false }
   - { id: skills,         show: true  }
   - { id: languages,      show: true  }
   - { id: experience,     show: true  }
   - { id: projects,       show: true  }
   - { id: education,      show: true  }
   - { id: certifications, show: true  }
-  - { id: publications,   show: false }
-  - { id: testimonials,   show: false  }
   - { id: contact,        show: true  }
 
-# ── Social links ───────────────────────────── (leave blank to hide) ───
 social:
   github:   "https://github.com/jargisbi-crypto"
-  linkedin: "https://linkedin.com/in/yourusername"
+  linkedin: ""
   twitter:  ""
   website:  ""
 
-# ── About ──────────────────────────────────────────────────────────────
-# Use | for multi-line text. Indent each line by 2 spaces.
 about: |
   Técnico en sistemas y telecomunicaciones con experiencia en soporte técnico, gestión de redes, administración de plataformas de control, automatización de procesos y distribución logística.
   Conocimientos en SAP HANA, Power BI, Excel avanzado, plataformas FORTINET y MIKROTIK, así como en el desarrollo de formularios web y reportes automatizados. Orientado a la mejora continua, la resolución de problemas y la optimización de procesos operativos.
-# ── Stats ──────────────────────────────────────────────────────────────
-# Customise each label and value freely — change "Projects Shipped" to
-# "Active Customers", "Happy Clients", "Open Source Stars", etc.
-# Optional fields: prefix (e.g. "$") and suffix (e.g. "+" or "k").
-# Remove all entries or set show: false above to hide this section.
-stats:
-  - { label: "Years Experience", value: 5,    suffix: "+" }
-  - { label: "Projects Shipped", value: 20,   suffix: "+" }
-  - { label: "Happy Clients",    value: 50,   suffix: "+" }
-  - { label: "Cups of Coffee",   value: 1200, suffix: ""  }
 
-# Examples of other combinations you can use:
-#   - { label: "Active Users",    value: 10000, suffix: "+" }
-#   - { label: "Revenue",         value: 2,     prefix: "$", suffix: "M+" }
-#   - { label: "Countries",       value: 12,    suffix: ""  }
-
-# ── Languages ──────────────────────────────────────────────────────────
-# level options: Native | Fluent | Conversational | Basic
 languages:
-  - { name: "English",  level: "Intermedio"        }
-  - { name: "Spanish",  level: "Nativo" }
+  - { name: "Español", level: "Native" }
+  - { name: "Inglés",  level: "Conversational" }
 
-# ── Skills ─────────────────────────────────────────────────────────────
 skills:
   - category: "Sistemas y Redes"
     items: [Soporte Técnico, Redes, Telecomunicaciones, FORTINET, MIKROTIK, Reparación de Equipos]
@@ -127,14 +51,12 @@ skills:
   - category: "Aptitudes"
     items: [Entendimiento Rápido, Adaptación Inmediata, Desarrollo Continuo]
 
-# ── Experience ─────────────────────────────────────────────────────────
 experience:
   - company: "Industrias Venado"
     role: "Auxiliar de Distribución"
     period: "Abril 2025 – Presente"
     description: |
-      Gestión de transporte interno y externo de mercadería, planificación operativa en plataformas DMS.
-      Control de ruteo con aplicación externa de camiones. Presentación de propuestas de mejora para la operativa y lógica de Excel avanzado.
+      Gestión de transporte interno y externo de mercadería, planificación operativa en plataformas DMS. Control de ruteo con aplicación externa de camiones. Presentación de propuestas de mejora para la operativa y lógica de Excel avanzado.
     highlights:
       - Canales atendidos: Horizontal, Provincia, Tradicional, Supermercado, Gastronómico, instituciones.
       - Integración de indicadores con Power BI y generación de reportes diarios y mensuales.
@@ -175,8 +97,6 @@ experience:
     description: |
       Implementación de mejoras para el control de ventas. Gestión y manejo del libro de Kardex.
 
-# ── Projects ───────────────────────────────────────────────────────────
-# Set featured: true to show in the Featured section (max 3 recommended)
 projects:
   - name: "Aplicativo Web de Devoluciones"
     description: "Desarrollo de un aplicativo web para la gestión de devoluciones de mercadería, con reportes y validaciones integradas para optimizar el flujo de trabajo."
@@ -188,7 +108,6 @@ projects:
     tags: [Power BI, SAP HANA, PostgreSQL, Automatización]
     featured: true
 
-# ── Education ──────────────────────────────────────────────────────────
 education:
   - institution: "Domingo Savio (Universidad)"
     degree: "Ingeniería en Sistemas"
@@ -206,7 +125,6 @@ education:
     degree: "Bachillerato"
     period: "2008 – 2020"
 
-# ── Certifications ─────────────────────────────────────────────────────
 certifications:
   - title: "Excel Avanzado + Prácticas y Macros"
     issuer: "Udemy"
@@ -230,87 +148,7 @@ certifications:
     issuer: "IngeLearn"
     date: ""
 
-
-# ── Publications ───────────────────────────────────────────────────────
-# Optional — ideal for researchers, academics, and technical writers.
-# type options: conference | journal | preprint | book-chapter | workshop
-publications:
-  - title: "Scaling Real-Time Collaboration in Distributed Systems"
-    authors: "Rivera A, Chen L, Patel S"
-    venue: "USENIX ATC 2023"
-    year: "2023"
-    url: "https://arxiv.org/abs/example"
-    type: "conference"
-    tags: [distributed-systems, real-time, scalability]
-
-  - title: "Micro-Frontend Architecture Patterns for Large-Scale SPAs"
-    authors: "Rivera A"
-    venue: "IEEE Software"
-    year: "2022"
-    url: ""
-    type: "journal"
-    tags: [frontend, architecture, micro-frontends]
-
-# ── Testimonials ───────────────────────────────────────────────────────
-testimonials:
-  - name: "Sarah Chen"
-    title: "Engineering Manager"
-    company: "Acme Corp"
-    relationship: "Manager"   # e.g. Manager | Colleague | Client | Mentor
-    quote: |
-      Alex is one of the most thoughtful engineers I've had the pleasure of
-      working with. They consistently delivered high-quality work on time and
-      elevated the entire team's standards.
-    photoUrl: ""              # URL to headshot — leave empty for initials
-
-  - name: "James Okafor"
-    title: "Senior Product Designer"
-    company: "Startup XYZ"
-    relationship: "Colleague"
-    quote: |
-      Working with Alex was a joy. They have a rare ability to translate vague
-      product requirements into clean, elegant code. Our collaboration made the
-      product significantly better.
-    photoUrl: ""
-
-  - name: "Priya Nair"
-    title: "CTO"
-    company: "FinTech Ventures"
-    relationship: "Client"
-    quote: |
-      Alex delivered the project ahead of schedule and the code quality was
-      exceptional. They communicated proactively, flagged risks early, and were
-      genuinely invested in our success.
-    photoUrl: ""
-
-# ── Analytics (optional, always free) ──────────────────────────────────────
-# Two ways to track who visits your portfolio — both free, no credit card:
-#
-# 1. GitHub built-in traffic (zero setup — already there!)
-#    Go to your repository → Insights → Traffic.
-#    Shows unique visitors, page views, and top referrers for the last 14 days.
-#
-# 2. GoatCounter (more detail, privacy-friendly, free forever for personal use)
-#    Sign up at https://www.goatcounter.com — you'll get a short code, e.g. "janedoe"
-#    Uncomment the two lines below and replace "yourcode" with your GoatCounter code:
-#
-# analytics:
-#   goatcounterCode: "yourcode"
-
-# ── Blog ─────────────────────────────────────────────────────────────────────
-# Drop any .md file into the blog/ folder — it becomes a post automatically.
-# Each post starts with a small block called "frontmatter" (between --- lines):
-#
-#   ---
-#   title: "My Post Title"
-#   date: "2025-01-15"
-#   tags: [life, tech]
-#   excerpt: "One sentence that appears on the listing page."
-#   ---
-#
-# Then write your post in plain Markdown below the closing ---.
-# See the sample posts in blog/ to get started.
 blog:
-  enabled: true
+  enabled: false
   title: "Blog"
-  description: "Thoughts, stories and ideas — everything in one place."
+  description: "Notas y proyectos."
