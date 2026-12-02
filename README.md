@@ -159,7 +159,7 @@ Conflicts are extremely rare. They only occur if GitVitae renames a field in `po
 
 **Can I make my repo private?** GitHub Pages requires a paid plan for private repos.
 
-----
+---
 
 ## Built with
 
