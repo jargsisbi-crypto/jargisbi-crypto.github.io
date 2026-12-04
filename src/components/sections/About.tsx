@@ -112,8 +112,8 @@ export function About() {
     config.stats.length > 0
       ? config.stats.slice(0, 4)
       : [
-          { label: 'Years Experience', value: 5, prefix: '', suffix: '+' },
-          { label: 'Projects Shipped', value: 20, prefix: '', suffix: '+' },
+          { label: 'Años Experiencia', value: 3, prefix: '', suffix: '+' },
+          { label: 'Proyectos Realizados', value: 8, prefix: '', suffix: '+' },
           {
             label: 'Technologies',
             value: config.skills.reduce((acc, s) => acc + s.items.length, 0),
