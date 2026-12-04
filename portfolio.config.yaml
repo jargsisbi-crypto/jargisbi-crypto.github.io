@@ -112,20 +112,23 @@ stats:
 # ── Languages ──────────────────────────────────────────────────────────
 # level options: Native | Fluent | Conversational | Basic
 languages:
-  - { name: "English",  level: "Native"        }
-  - { name: "Spanish",  level: "Conversational" }
-  - { name: "Mandarin", level: "Basic"          }
+  - { name: "English",  level: "Conversacional"        }
+  - { name: "Español",  level: "Nativo" }
 
 # ── Skills ─────────────────────────────────────────────────────────────
 skills:
-  - category: "Frontend"
-    items: [React, TypeScript, Next.js, Tailwind CSS, Framer Motion]
-  - category: "Backend"
-    items: [Node.js, Express, PostgreSQL, Redis, GraphQL]
-  - category: "DevOps"
-    items: [Docker, AWS, CI/CD, Kubernetes, Terraform]
-  - category: "Tools"
-    items: [Git, Figma, Jest, Storybook, Datadog]
+  - category: "Desarrollo y Programación"
+    items: [JavaScript, Python, HTML5, CSS3, Django, APIs REST, Git, Figma, Jest, Storybook, Docker, AWS]
+  - category: "Infraestructura y Redes"
+    items: [FORTINET, MIKROTIK, Soporte de Telecomunicaciones, Gestión de Redes, Reparación de Equipos]
+  - category: "Sistemas Empresariales (SAP)"
+    items: [SAP HANA (MM, SD, PP, PS, HCM, EWM, IBP), SAP BASIS, SAP Analytics Cloud / BI]
+  - category: "Datos y Automatización"
+    items: [Power BI, Excel Avanzado (Macros), PostgreSQL, Automatización de Reportes, Formularios Web Dinámicos]
+  - category: "Logística y Operaciones"
+    items: [Gestión de Inventarios , Gestión de Almacenes, Gestión de Distribución, Plataformas DMS (QuadMinds), WMS]
+  - category: "Habilidades Directivas"
+    items: [Liderazgo Transformacional, Coaching, Liderazgo Autoritario (Situacional), Liderazgo Transaccional]
 
 # ── Experience ─────────────────────────────────────────────────────────
 experience:
