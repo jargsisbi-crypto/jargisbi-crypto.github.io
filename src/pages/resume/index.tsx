@@ -365,7 +365,7 @@ function TwoColumnLayout() {
   return (
     <div>
       <ResumeHeader />
-      <div className="grid grid-cols-[200px_1fr] gap-8">
+      <div className="grid grid-cols-[230px_1fr] gap-6">
         {/* Sidebar */}
         <aside className="border-border space-y-0 border-r pr-6">
           <SkillsBlock />
