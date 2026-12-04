@@ -208,14 +208,11 @@ function SkillsBlock() {
       <SectionLabel>Skills</SectionLabel>
       <div className="space-y-1.5">
         {config.skills.map((cat) => (
-          <div
-            key={cat.category}
-            className="flex gap-1.5 text-xs leading-relaxed"
-          >
-            <span className="text-foreground min-w-[72px] shrink-0 font-medium whitespace-nowrap">
+          <div key={cat.category} className="mb-2.5 text-xs leading-relaxed">
+            <span className="text-foreground block font-semibold">
               {cat.category}
             </span>
-            <span className="text-muted-foreground">
+            <span className="text-muted-foreground block break-words">
               {cat.items.join(', ')}
             </span>
           </div>
