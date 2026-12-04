@@ -99,10 +99,10 @@ about: |
 # Optional fields: prefix (e.g. "$") and suffix (e.g. "+" or "k").
 # Remove all entries or set show: false above to hide this section.
 stats:
-  - { label: "Years Experience", value: 5,    suffix: "+" }
-  - { label: "Projects Shipped", value: 20,   suffix: "+" }
-  - { label: "Happy Clients",    value: 50,   suffix: "+" }
-  - { label: "Cups of Coffee",   value: 1200, suffix: ""  }
+  - { label: "Años de Experiencia", value: 3,    suffix: "+" }
+  - { label: "Proyectos Realizados", value: 8,   suffix: "+" }
+  - { label: "Personales Satisfechos",    value: 25,   suffix: "+" }
+  - { label: "Compromiso",   value: 100, suffix: "%"  }
 
 # Examples of other combinations you can use:
 #   - { label: "Active Users",    value: 10000, suffix: "+" }
