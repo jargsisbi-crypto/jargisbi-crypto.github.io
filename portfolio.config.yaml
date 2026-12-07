@@ -132,38 +132,58 @@ skills:
 
 # ── Experience ─────────────────────────────────────────────────────────
 experience:
-  - company: "Acme Corp"
-    role: "Senior Full-Stack Engineer"
-    period: "2022 – Present"
+  - company: "Industrias Venado"
+    role: "Auxiliar de Distribución"
+    period: "Abril 2025 – Presente"
     description: |
-      Led migration of monolithic Rails app to microservices.
-      Reduced p99 latency by 60%. Mentored a team of 4 engineers.
+      Gestión integral de la cadena de distribución, liderando la planificación operativa y el control de ruteo mediante plataformas DMS (QuadMinds) y aplicaciones de monitoreo.
     highlights:
-      - Microservices migration
-      - 60% latency reduction
-      - Team leadership
+      - Optimización de la operativa de transporte interno y externo, cubriendo canales tradicionales, supermercados, gastronomía e institucionales.
+      - Implementación de KPIs en Power BI, automatizando reportes diarios y mensuales para la gerencia y la operación.
+      - Administración de pagos y movimientos intercentros en SAP HANA a nivel Oriente.
+      - Liderazgo del proyecto de desarrollo de un aplicativo web para la gestión y validación de devoluciones de mercadería.
 
-  - company: "Startup XYZ"
-    role: "Software Engineer"
-    period: "2020 – 2022"
+  - company: "Industrias Venado"
+    role: "Auxiliar de Sistemas Nivel Oriente y Valles"
+    period: "Enero 2024 – Marzo 2025"
     description: |
-      Built real-time collaboration features for a SaaS platform serving
-      50k users. Owned the entire frontend from scratch.
+      Administración de infraestructura tecnológica y soporte técnico especializado para garantizar la continuidad operativa de la empresa.
     highlights:
-      - Real-time collaboration
-      - 50k users
-      - Frontend ownership
+      - Gestión de incidencias críticas de telecomunicaciones y soporte en plataformas de control de equipos.
+      - Ejecución de proyectos de migración y actualización de infraestructura de red con equipos FORTINET y MIKROTIK.
+      - Diseño e implementación de soluciones de automatización mediante formularios web y reportes dinámicos.
+      - Soporte y gestión de procesos administrativos en SAP HANA.
 
-  - company: "Freelance"
-    role: "Web Developer"
-    period: "2018 – 2020"
+  - company: "Industrias Venado"
+    role: "Consultor Externo en Sistemas"
+    period: "Agosto 2023 – Diciembre 2023"
     description: |
-      Delivered 20+ web projects for small businesses and agencies across
-      e-commerce, marketing, and internal tools.
+      Asesoría técnica externa enfocada en la implementación, mantenimiento y optimización de soluciones informáticas corporativas.
+
+  - company: "Industrias Venado"
+    role: "Pasantía en Sistemas"
+    period: "Mayo 2023 – Julio 2023"
+    description: |
+      Soporte operativo en el área de sistemas y telecomunicaciones, colaborando en el mantenimiento preventivo y correctivo de la infraestructura.
+
+  - company: "NAIRA"
+    role: "Técnico de Soporte Externo"
+    period: "2021 – Abril 2023"
+    description: |
+      Proveedor de servicios técnicos especializados para empresas del sector industrial y comercial.
     highlights:
-      - 20+ projects
-      - E-commerce
-      - Internal tools
+      - Instalación y mantenimiento de infraestructura de redes, cámaras de seguridad y cableado estructurado.
+      - Soporte técnico en telecomunicaciones y reparación especializada de equipos (laptops, PC y hardware corporativo).
+      - Gestión de atención técnica dedicada a la cuenta principal (Industrias Venado).
+
+  - company: "Librería Bazar"
+    role: "Gestión de Mejoras y Control"
+    period: "2019 – 2021"
+    description: |
+      Optimización de procesos administrativos y control de inventarios.
+    highlights:
+      - Implementación de mejoras en los sistemas de control de ventas y atención al cliente.
+      - Gestión y auditoría del libro de Kardex para el control exacto de entradas y salidas de mercadería.
 
 # ── Projects ───────────────────────────────────────────────────────────
 # Set featured: true to show in the Featured section (max 3 recommended)
