@@ -19,7 +19,7 @@ interface NavbarProps {
 }
 
 const SECTION_LABELS: Record<string, string> = {
-  about: 'About',
+  about: 'Sobre mí',
   stats: 'Stats',
   skills: 'Skills',
   languages: 'Languages',
