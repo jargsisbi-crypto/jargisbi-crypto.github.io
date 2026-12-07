@@ -522,6 +522,20 @@ export function ResumePage({ theme, onToggleTheme }: ResumePageProps) {
         @media print {
           @page { margin: 1.4cm 1.6cm; size: A4 portrait; }
           body { background: white !important; }
+
+          @page {
+            margin-bottom: 0 !important;
+          }
+          /* Ocultar el robot flotante de chat/IA */
+          .fixed.bottom-4.right-4, 
+          .fixed.bottom-6.right-6,
+          [class*="chat"],
+          [class*="assistant"],
+          [aria-label="Chat"] {
+            display: none !important;
+          }
+
+        
           /* Neutralise framer-motion transforms and min-height overflows */
           [data-framer-component-type],
           [style*="transform"],
