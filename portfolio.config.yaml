@@ -76,7 +76,7 @@ sections:
   - { id: education,      show: true  }
   - { id: certifications, show: true  }
   - { id: publications,   show: false }
-  - { id: testimonials,   show: true  }
+  - { id: testimonials,   show: false  }
   - { id: contact,        show: true  }
 
 # ── Social links ───────────────────────────── (leave blank to hide) ───
@@ -188,32 +188,60 @@ experience:
 # ── Projects ───────────────────────────────────────────────────────────
 # Set featured: true to show in the Featured section (max 3 recommended)
 projects:
-  - name: "OpenDesk"
-    description: "An open-source project management tool built with React and Go. 2.3k GitHub stars. Real-time updates via WebSockets."
-    tags: [React, Go, WebSockets, PostgreSQL]
-    liveUrl: "https://opendesk.example.com"
-    repoUrl: "https://github.com/yourusername/opendesk"
-    featured: true
-
-  - name: "CodeLens"
-    description: "VS Code extension that uses AI to generate inline documentation. 10k+ installs from the marketplace."
-    tags: [TypeScript, OpenAI, "VS Code API"]
+  - name: "Sistema de Control de Kardex ERP"
+    description: "Desarrollo web para el control exacto de entradas y salidas de Kardex, integrado con lógica de ERP para la optimización del control de ventas."
+    tags: [Desarrollo Web, ERP, Base de Datos]
     liveUrl: ""
-    repoUrl: "https://github.com/yourusername/codelens"
+    repoUrl: ""
     featured: true
 
-  - name: "PriceWatch"
-    description: "Browser extension that tracks price history on e-commerce sites and alerts users to drops."
-    tags: [JavaScript, "Chrome API", Node.js]
-    liveUrl: "https://pricewatch.example.com"
-    repoUrl: "https://github.com/yourusername/pricewatch"
+  - name: "Aplicativo Web de Devoluciones"
+    description: "Sistema para el registro de rechazos y devoluciones de mercadería en el retorno de camiones. Automatiza la validación de ajustes de venta y genera informes con alertas."
+    tags: [Desarrollo Web, Automatización, Reportes]
+    liveUrl: ""
+    repoUrl: ""
+    featured: true
+
+  - name: "Control de Carga y Descarga Nacional"
+    description: "Aplicativo web diseñado para el registro y validación de camiones a nivel nacional, asegurando la correcta recepción y almacenamiento de la mercadería."
+    tags: [Desarrollo Web, Logística, Validación]
+    liveUrl: ""
+    repoUrl: ""
+    featured: true
+
+  - name: "Dashboard Ejecutivo de KPIs (Power BI)"
+    description: "Implementación de tableros de indicadores a nivel gerencial para el seguimiento de avances, reportes de mejora continua y toma de decisiones estratégicas."
+    tags: [Power BI, KPIs, Gerencia]
+    liveUrl: ""
+    repoUrl: ""
     featured: false
 
-  - name: "Logbook"
-    description: "A minimalist journaling app with end-to-end encryption. Built in a weekend. 500+ users."
-    tags: ["React Native", SQLite, Crypto]
+  - name: "Sistema de Alertas y Control Operativo"
+    description: "Desarrollo de indicadores operativos en Power BI enfocados en niveles de alerta, control de mejora y monitoreo de Kardex para la operación diaria."
+    tags: [Power BI, Alertas, Operaciones]
     liveUrl: ""
-    repoUrl: "https://github.com/yourusername/logbook"
+    repoUrl: ""
+    featured: false
+
+  - name: "Registro y Control de Stock de Equipos"
+    description: "Plataforma para el control del registro externo de equipos del área de sistemas, permitiendo el seguimiento de estados y ubicación del hardware."
+    tags: [Desarrollo Web, Inventario, IT]
+    liveUrl: ""
+    repoUrl: ""
+    featured: false
+
+  - name: "Generador de Reportes de Validación IT"
+    description: "Herramienta de generación automatizada de reportes para jefatura, enfocada en la validación de procesos y actividades del área de sistemas."
+    tags: [Automatización, Reportes, IT]
+    liveUrl: ""
+    repoUrl: ""
+    featured: false
+
+  - name: "Renovación de Infraestructura Nacional"
+    description: "Acompañamiento técnico en el despliegue de la nueva infraestructura de redes y telecomunicaciones a nivel nacional, incluyendo la renovación de equipos en Industrias Venado."
+    tags: [FORTINET, MIKROTIK, Redes]
+    liveUrl: ""
+    repoUrl: ""
     featured: false
 
 # ── Education ──────────────────────────────────────────────────────────
