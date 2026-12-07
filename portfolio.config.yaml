@@ -218,32 +218,89 @@ projects:
 
 # ── Education ──────────────────────────────────────────────────────────
 education:
-  - institution: "University of California, Berkeley"
-    degree: "B.S. Computer Science"
-    period: "2014 – 2018"
+  - institution: "Domingo Savio (Universidad)"
+    degree: "Ingeniería en Sistemas"
+    period: "Cursando"
+  - institution: "Infocal (Instituto)"
+    degree: "Redes y Telecomunicaciones + Reparación de Equipos"
+    period: ""
+  - institution: "Domingo Savio (Instituto)"
+    degree: "Operador de Computadoras"
+    period: ""
+  - institution: "Domingo Savio (Instituto)"
+    degree: "Redes y Telecomunicaciones"
+    period: ""
+  - institution: "Capses (Instituto)"
+    degree: "Reparación de Equipos"
+    period: ""
+  - institution: "Eugenia Ravasco (Colegio)"
+    degree: "Bachillerato"
+    period: "2008 – 2020"
 
 # ── Certifications ─────────────────────────────────────────────────────
 certifications:
-  - title: "AWS Certified Solutions Architect – Associate"
-    issuer: "Amazon Web Services"
-    date: "2023"
-    credentialUrl: "https://aws.amazon.com/verification"
-    badgeUrl: "https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png"
-    tags: [Cloud, Architecture, AWS]
-
-  - title: "Professional Scrum Master I"
-    issuer: "Scrum.org"
-    date: "2022"
-    credentialUrl: "https://www.scrum.org/certificates"
-    badgeUrl: "https://images.credly.com/size/340x340/images/a2790314-008a-4c3d-9e11-2a8f48155adc/image.png"
-    tags: [Agile, Scrum, Leadership]
-
-  - title: "Google Professional Data Engineer"
-    issuer: "Google Cloud"
-    date: "2021"
+  - title: "Desarrollo Web + Desarrollo de Aplicaciones (Django)"
+    issuer: "Udemy"
+    date: ""
     credentialUrl: ""
     badgeUrl: ""
-    tags: [Data, GCP, BigQuery]
+    tags: [Python, Django, Web]
+    
+  - title: "Excel Avanzado + Prácticas y Macros"
+    issuer: "Udemy"
+    date: ""
+    credentialUrl: ""
+    badgeUrl: ""
+    tags: [Excel, Datos]
+
+  - title: "Power BI + Prácticas"
+    issuer: "Udemy"
+    date: ""
+    credentialUrl: ""
+    badgeUrl: ""
+    tags: [Power BI, Datos]
+
+  - title: "Manejo de Datos de la Web"
+    issuer: "Udemy"
+    date: ""
+    credentialUrl: ""
+    badgeUrl: ""
+    tags: [Web, Datos]
+
+  - title: "Gestión de Almacenes e Inventarios (FIFO, Stock y Logística)"
+    issuer: "Udemy"
+    date: ""
+    credentialUrl: ""
+    badgeUrl: ""
+    tags: [Logística, Inventarios]
+
+  - title: "Gestión de Indicadores de KPIs + Power BI e Informes"
+    issuer: "Udemy"
+    date: ""
+    credentialUrl: ""
+    badgeUrl: ""
+    tags: [KPIs, Power BI]
+
+  - title: "PostgreSQL + Power BI y Conexiones"
+    issuer: "Udemy"
+    date: ""
+    credentialUrl: ""
+    badgeUrl: ""
+    tags: [PostgreSQL, Power BI, SQL]
+
+  - title: "WMS Optimización de Centros"
+    issuer: "Udemy"
+    date: "Cursando"
+    credentialUrl: ""
+    badgeUrl: ""
+    tags: [WMS, Logística]
+
+  - title: "Automatizaciones Industriales 4.0 en el Área Operativa"
+    issuer: "IngeLearn"
+    date: ""
+    credentialUrl: ""
+    badgeUrl: ""
+    tags: [Industria 4.0, Automatización]
 
 
 # ── Publications ───────────────────────────────────────────────────────
