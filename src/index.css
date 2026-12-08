@@ -743,7 +743,10 @@ html {
   a[href]::after {
     content: none !important;
   }
-
+  
+  footer {
+  display: none !important;
+  }
   /* Sensible page breaks — avoid splitting small cards */
   #experience,
   #projects,
