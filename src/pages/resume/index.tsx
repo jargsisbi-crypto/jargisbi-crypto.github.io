@@ -68,7 +68,7 @@ function ResumeHeader({ compact = false }: { compact?: boolean }) {
               className="hover:text-primary flex items-center gap-1 transition-colors"
             >
               <FaGithub size={11} />{' '}
-              {config.social.github.replace('https://github.com/', '')}
+              GitHub
             </a>
           )}
           {config.social.linkedin && (
@@ -79,7 +79,7 @@ function ResumeHeader({ compact = false }: { compact?: boolean }) {
               className="hover:text-primary flex items-center gap-1 transition-colors"
             >
               <FaLinkedin size={11} />{' '}
-              {config.social.linkedin.replace('https://linkedin.com/in/', '')}
+              LinkedIn
             </a>
           )}
           {config.social.website && (
