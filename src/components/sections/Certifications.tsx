@@ -19,7 +19,7 @@ export function Certifications() {
           viewport={{ once: true, margin: '-80px' }}
           className="text-primary mb-4 font-mono text-xs font-medium tracking-widest uppercase"
         >
-          Certifications
+          Certificaciones
         </motion.p>
         <motion.h2
           variants={fadeUp}
@@ -29,7 +29,7 @@ export function Certifications() {
           viewport={{ once: true, margin: '-80px' }}
           className="section-heading text-foreground mb-10 text-4xl md:text-5xl"
         >
-          Credentials & Badges
+          Otros Cursos
         </motion.h2>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
