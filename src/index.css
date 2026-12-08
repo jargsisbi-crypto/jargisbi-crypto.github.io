@@ -702,6 +702,7 @@ html {
   nav,
   [data-testid='navbar'],
   [data-demo-banner],
+  footer,
   .no-print {
     display: none !important;
   }
