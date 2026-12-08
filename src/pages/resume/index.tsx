@@ -348,7 +348,7 @@ function AboutBlock() {
   if (!isSectionVisible('about') || !config.about) return null;
   return (
     <div className="mb-6">
-      <SectionLabel>Resumen</SectionLabel>
+      <SectionLabel>Perfil Profesional</SectionLabel>
       <p className="text-muted-foreground text-xs leading-relaxed">
         {config.about}
       </p>
