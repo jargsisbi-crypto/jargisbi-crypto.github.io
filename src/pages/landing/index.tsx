@@ -1063,33 +1063,7 @@ export function LandingPage({ theme, onToggleTheme }: LandingPageProps) {
         </motion.div>
       </section>
 
-      {/* ── Footer ────────────────────────────────────────────────────────── */}
-      <footer className="border-border border-t px-6 py-8">
-        <div className="text-muted-foreground mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 text-xs sm:flex-row">
-          <span>
-            <span className="text-foreground text-base font-semibold">
-              Git<span className="text-primary">Vitae</span>
-            </span>{' '}
-            · Free and open source
-          </span>
-          <div className="flex items-center gap-6">
-            <a
-              href="#/demo"
-              className="hover:text-foreground transition-colors"
-            >
-              Live demo
-            </a>
-            <a
-              href={GITHUB_REPO_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-foreground flex items-center gap-1.5 transition-colors"
-            >
-              <Github size={13} /> GitHub
-            </a>
-          </div>
-        </div>
-      </footer>
+      
     </div>
   );
 }
