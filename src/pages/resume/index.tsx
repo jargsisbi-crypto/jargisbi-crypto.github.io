@@ -114,7 +114,7 @@ function ExperienceBlock() {
     return null;
   return (
     <div className="mb-6">
-      <SectionLabel>Experience</SectionLabel>
+      <SectionLabel>Experiencia</SectionLabel>
       <div className="space-y-4">
         {config.experience.map((job, i) => (
           <div key={i} className="break-inside-avoid">
@@ -162,7 +162,7 @@ function ProjectsBlock({ condensed = false }: { condensed?: boolean }) {
   if (!shown.length) return null;
   return (
     <div className="mb-6">
-      <SectionLabel>Projects</SectionLabel>
+      <SectionLabel>Proyectos</SectionLabel>
       <div className="space-y-3">
         {shown.map((proj, i) => (
           <div key={i} className="break-inside-avoid">
@@ -205,7 +205,7 @@ function SkillsBlock() {
   if (!isSectionVisible('skills') || !config.skills?.length) return null;
   return (
     <div className="mb-5">
-      <SectionLabel>Skills</SectionLabel>
+      <SectionLabel>Habilidades</SectionLabel>
       <div className="space-y-1.5">
         {config.skills.map((cat) => (
           <div key={cat.category} className="mb-2.5 text-xs leading-relaxed">
@@ -226,7 +226,7 @@ function EducationBlock() {
   if (!isSectionVisible('education') || !config.education?.length) return null;
   return (
     <div className="mb-5">
-      <SectionLabel>Education</SectionLabel>
+      <SectionLabel>Educación</SectionLabel>
       <div className="space-y-2">
         {config.education.map((edu, i) => (
           <div key={i} className="break-inside-avoid">
@@ -253,7 +253,7 @@ function CertificationsBlock() {
     return null;
   return (
     <div className="mb-5">
-      <SectionLabel>Certifications</SectionLabel>
+      <SectionLabel>Certificados</SectionLabel>
       <div className="space-y-1.5">
         {config.certifications.map((cert, i) => (
           <div key={i} className="flex break-inside-avoid items-start gap-2">
@@ -279,7 +279,7 @@ function LanguagesBlock() {
   if (!config.languages?.length) return null;
   return (
     <div className="mb-5">
-      <SectionLabel>Languages</SectionLabel>
+      <SectionLabel>Idiomas</SectionLabel>
       <div className="space-y-1">
         {config.languages.map((lang) => (
           <div
@@ -300,7 +300,7 @@ function PublicationsBlock() {
   if (!isSectionVisible('publications') || !pubs.length) return null;
   return (
     <div className="mb-6">
-      <SectionLabel>Publications</SectionLabel>
+      <SectionLabel>Publicaciones</SectionLabel>
       <div className="space-y-3">
         {pubs.map((pub, i) => (
           <div key={i} className="break-inside-avoid">
@@ -348,7 +348,7 @@ function AboutBlock() {
   if (!isSectionVisible('about') || !config.about) return null;
   return (
     <div className="mb-6">
-      <SectionLabel>Summary</SectionLabel>
+      <SectionLabel>Resumen</SectionLabel>
       <p className="text-muted-foreground text-xs leading-relaxed">
         {config.about}
       </p>
